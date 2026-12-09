@@ -1,10 +1,5 @@
-# IUITracker
+# カナカナ（旧名Rhythm）WEB版
 
-治療サイクルと日々の記録を管理するWebアプリです。
+2026年12月9日にWEB版の提供を終了し、iOS版に一本化しました。iOS版で同じGoogleアカウントを使うと、同期済みの記録を引き続き利用できます。
 
-## 移転先
-
-開発元と公開先を `myportfolio` に統合しました。このリポジトリは旧URLの転送用です。
-
-- アプリ: https://kobasho-unihota.github.io/myportfolio/apps/IUITracker/
-- ソース: https://github.com/kobasho-unihota/myportfolio/tree/main/apps/IUITracker
+旧WEB版のソースはGit履歴に保管しています。このURLでは提供終了のお知らせを表示します。
